@@ -1,0 +1,34 @@
+"""Code by generated Speakeasy (https://speakeasy.com). DO EDIT."""
+# @generated-id: 5bd25cdf9c7a
+
+from __future__ import annotations
+from mistralai.client.types import BaseModel
+from typing import Any, Dict, Union
+from typing_extensions import TypeAliasType, TypedDict
+
+
+RealtimeTranscriptionErrorDetailMessageTypedDict = TypeAliasType(
+    "RealtimeTranscriptionErrorDetailMessageTypedDict", Union[str, Dict[str, Any]]
+)
+r"""Human-readable error message."""
+
+
+RealtimeTranscriptionErrorDetailMessage = TypeAliasType(
+    "RealtimeTranscriptionErrorDetailMessage", Union[str, Dict[str, Any]]
+)
+r"""Human-readable message."""
+
+
+class RealtimeTranscriptionErrorDetailTypedDict(TypedDict):
+    message: RealtimeTranscriptionErrorDetailMessageTypedDict
+    r"""Internal error code for debugging."""
+    code: int
+    r"""Human-readable message."""
+
+
+class RealtimeTranscriptionErrorDetail(BaseModel):
+    message: RealtimeTranscriptionErrorDetailMessage
+    r"""Human-readable message."""
+
+    code: int
+    r"""Internal error code for debugging."""
